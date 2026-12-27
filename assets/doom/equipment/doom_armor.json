@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "doom:doom_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "doom:doom_armor"
+      }
+    ]
+  }
+}
