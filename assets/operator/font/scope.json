@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "operator:font/scope.png",
+      "ascent": 24,
+      "height": 42,
+      "chars": [
+        "\ue001"
+      ]
+    }
+  ]
+}
