@@ -3,8 +3,8 @@
     {
       "type": "bitmap",
       "file": "operator:font/scope.png",
-      "ascent": 24,
-      "height": 42,
+      "ascent": 47,
+      "height": 100,
       "chars": [
         "\ue001"
       ]
