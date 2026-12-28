@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sentry:sentry"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "sentry:sentry"
+      }
+    ]
+  }
+}
