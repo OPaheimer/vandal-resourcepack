@@ -1,0 +1,42 @@
+{
+  "textures": {
+    "0": "poseidon:item/ocean_sigil",
+    "particle": "poseidon:item/ocean_sigil"
+  },
+  "elements": [
+    {
+      "name": "whirlpool_sigil_ground",
+      "from": [
+        0.0,
+        7.92,
+        0.0
+      ],
+      "to": [
+        16.0,
+        8.08,
+        16.0
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}
